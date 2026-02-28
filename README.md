@@ -74,6 +74,3 @@ npm run dev
 2. **Simulation:** Use the "Inject Tick" button to manually push market data into the Kafka pipeline.
 3. **Trading:** Execute BUY/SELL orders. The **Risk Manager** will validate your balance and portfolio exposure in real-time.
 4. **Backtesting:** Run the Vector Backtester to simulate an SMA Crossover strategy on 100 historical intervals.
-
-## ⚖️ License
-MIT License - see [LICENSE](LICENSE) for details.
